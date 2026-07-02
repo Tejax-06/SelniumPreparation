@@ -1,0 +1,8 @@
+<!DOCTYPE suite >
+<suite name="Test Suite">
+    <test name="Regression Tests">
+        <classes>
+            <class name="practiceTestNg.practiceTestNg"/>
+        </classes>
+    </test>
+</suite>
