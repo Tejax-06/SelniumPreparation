@@ -3,12 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="practiceTestNg.windowHandles">
+      <class name="seleniumIntrviewPrograms.DataProviders">
         <methods>
-          <include name="lanchBrowser"/>
-          <include name="naviagetToUrl"/>
+          <include name="TC1"/>
         </methods>
-      </class> <!-- practiceTestNg.windowHandles -->
+      </class> <!-- seleniumIntrviewPrograms.DataProviders -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
